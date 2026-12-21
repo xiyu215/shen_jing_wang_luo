@@ -1,5 +1,7 @@
 # shen_jing_wang_luo
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 使用 [dezero](https://github.com/oreilly-japan/deep-learning-from-scratch-3) 学习神经网络基础与**基于神经网络的 Q-Learning（QNet）** 的练习仓库，涵盖从线性回归、两层非线性拟合到 3×4 网格世界强化学习的递进实验。
 
 ## 文件说明
